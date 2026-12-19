@@ -1,0 +1,91 @@
+# Project Progress
+
+## Overview
+Training LLMs to improve reasoning capabilities using Answer Set Programming (ASP) guided reward functions and grid puzzle datasets.
+
+---
+
+## Phase 1: Dataset Creation (1000 - 5000 samples)
+- Collect grid puzzles of all dimensions
+- ~~Use data enricher to create similar problems~~ *(marked as bad idea, especially for SLMs)*
+
+---
+
+## Phase 2: Supervised Fine-Tuning (SFT)
+- Prepare SFT-LoRA curated data and code
+- Write Terraform scripts to run SFT-LoRA training on AWS
+
+---
+
+## Phase 3: Reinforcement Learning from Feedback (RLF)
+
+### Key Concepts
+- **Why RLF over SFT?** 
+  - With RLF, we don't need explicit LLM responses; we can easily generate final solutions
+  - Easier to create reward functions and train the LLM
+  - Current SFT approach trains LLM to write ASP code but doesn't improve core reasoning
+  
+- **Proposed Approach**
+  - Generate reasoning traces from the LLM
+  - Train using RLF to focus on reasoning improvements
+  - Need generic datasets to benchmark reasoning progress before/after each stage
+
+- **ASP-Guided Reward Function**
+  - Using ASP to generate reference solutions for reward signal generation
+  - Implements Baral's vision of ASP-guided reward functions
+  - Reward function successfully created
+
+---
+
+## Key Novelties
+
+1. **Demonstrate LLM Reasoning Improvement**: Show that LLMs can improve reasoning by solving grid puzzles
+   - **[searched-by-ai]** Recommended benchmarks: 
+     - **MATH-500** - 500 competition mathematics problems for multi-step reasoning evaluation
+     - **GSM8K** - 1,319 grade-school math word problems (~90%+ frontier model performance)
+     - **CommonsenseQA** - 12k+ multiple-choice questions requiring commonsense reasoning
+     - **DROP** (Discrete Reasoning Over Paragraphs) - Reading comprehension with numerical reasoning
+     - **WinoGrande** - 44k commonsense reasoning problems via pronoun resolution
+     - **OpenBookQA** - Elementary science questions requiring commonsense + factual knowledge
+
+2. **Optimize SFT-LoRA Training**: Find shortcuts for efficient training
+   - Grid puzzles + instructions create huge context windows
+   - Consider token-level selective training and gradient optimization
+   - **[searched-by-ai]** Relevant papers on gradient optimization:
+     - **EG-SPO** (Entropy-Gated Selective Policy Optimization) - Routes tokens based on predictive entropy; high-entropy tokens get full updates, low-entropy get attenuated updates (+3.8% AIME, +2.9% MATH)
+     - **STAPO** (Spurious-Token-Aware Policy Optimization) - Silences rare spurious tokens (~0.01%) that disproportionately affect gradients while contributing minimally to reasoning
+     - **SkipPipe** - Partial pipeline framework reducing training time by up to 55% while preserving convergence
+
+3. **Fallback Publication Option**: If RLF cannot be implemented, SFT alone is publishable
+   - Publishing grid puzzle solving capabilities to relevant journals/conferences
+
+---
+
+## Step-by-Step Implementation Plan
+
+1. **Prepare Dataset** - Keep curated dataset ready (with 80-20 train-validation split)
+2. **Implement SFT-LoRA** - Write code and explore qLoRA (quantized LoRA)
+3. **Deploy Infrastructure** - Write Terraform code for AWS VM deployment
+4. **Validate Improvements** - Create curated validation set and measure performance
+5. **Expand Data** - If no improvements, gather more grid puzzles and ASP code examples
+   - **[searched-by-ai]** ASP training datasets on HuggingFace:
+     - **dt-lindberg/asp-arc-agi-data** - Large curated SFT corpus with cleaned ASP programs, reasoning traces, and LoRA adapters (~98k curated examples)
+     - **timo-pierre-schrader/asp-solver-in-the-loop-preference-dataset** - Solver-in-the-loop generated training data with preference labels (chosen vs. rejected ASP encodings) using external Clingo solver feedback
+6. **Scale Training** - Create additional training data as needed
+7. **Achieve Target Accuracy** - Reach 90% accuracy on SFT tasks
+8. **Implement RLF** - Deploy RLF training (requires significant compute resources)
+9. **Benchmark Progress** - Evaluate reasoning improvements on benchmark datasets before/after each stage
+10. **Write & Publish** - Prepare draft and manuscript for publication
+
+---
+
+## Aggressive Timeline
+
+| Task | Duration |
+|------|----------|
+| Step 1-3 (Data + SFT setup + Infrastructure) | 3 hours |
+| Steps 4-7 (Validation, scaling, achieving target accuracy) | ~15 days |
+| Step 8 (RLF implementation) | ~15 days |
+| Step 9 (Benchmarking) | Included in steps above |
+| Step 10 (Writing & publishing) | ~30 days (after related work review) |
+

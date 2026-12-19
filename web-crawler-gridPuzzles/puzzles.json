@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "grid_size": "4x6",
+    "difficulty": "Challenging",
+    "requested": 1,
+    "collected": 1,
+    "errors": 0,
+    "generated_at": "2026-07-26T06:53:09.507301Z"
+  },
+  "errors": [],
+  "puzzles": [
+    {
+      "title": "Play Ad-Free",
+      "clues": [
+        {
+          "id": "clue6",
+          "text": "1.The air conditioner with the 35,000 BTUs cooling capacity is either the $440 unit or the EnergyBeam 110."
+        },
+        {
+          "id": "clue16",
+          "text": "2.The Z-Free XL doesn't cost $700."
+        },
+        {
+          "id": "clue11",
+          "text": "3.The $440 unit has the 12-year warranty."
+        },
+        {
+          "id": "clue2",
+          "text": "4.The air conditioner with the 25,000 BTUs cooling capacity costs 65 dollars less than the item with the 7-year warranty."
+        },
+        {
+          "id": "clue15",
+          "text": "5.The Z-Free XL doesn't have exactly 25,000 BTUs in cooling capacity."
+        },
+        {
+          "id": "clue12",
+          "text": "6.The Coolstar XV5 has the 15-year warranty."
+        },
+        {
+          "id": "clue3",
+          "text": "7.The air conditioner with the 10-year warranty is either the EnergyBeam 110 or the item with the 20,000 BTUs cooling capacity."
+        },
+        {
+          "id": "clue8",
+          "text": "8.The Freezon Flux costs 65 dollars less than the air conditioner with the 1-year warranty."
+        },
+        {
+          "id": "clue9",
+          "text": "9.The $570 item, the unit with the 25,000 BTUs cooling capacity, and the EnergyBeam 110 are three different units."
+        },
+        {
+          "id": "clue4",
+          "text": "10.The item with the 12-year warranty costs 65 dollars more than the Coolstar XV5."
+        },
+        {
+          "id": "clue1",
+          "text": "11.Of the EnergyBeam 110 and the air conditioner with the 7-year warranty, one has the 30,000 BTUs cooling capacity and the other costs $635."
+        },
+        {
+          "id": "clue13",
+          "text": "12.The unit with the 15-year warranty doesn't have exactly 5,000 BTUs in cooling capacity."
+        },
+        {
+          "id": "clue7",
+          "text": "13.The Freezon Flux costs somewhat more than the item with the 5,000 BTUs cooling capacity."
+        },
+        {
+          "id": "clue14",
+          "text": "14.The Binson C40 doesn't cost $505."
+        }
+      ],
+      "story": "Barry and Laura are shopping for a new air conditioner, and they're having a little trouble differentiating between all their different options.  Help them out by matching each air conditioning unit to its price and cooling capacity (in BTUs), and determine the warranty period (in years) for each. Remember, as with all grid-based logic puzzles, no option in any category will ever be used more than once.  If you get stuck or run into problems, try the \"Clear Errors\" button to remove any mistakes that might be present on the grid, or the \"Hint\" button to see the next logical step in the puzzle.",
+      "answer_grid": [
+        [
+          "Prices",
+          "AC Units",
+          "Capcities",
+          "Warranties"
+        ],
+        [
+          "$375",
+          "",
+          "",
+          ""
+        ],
+        [
+          "$440",
+          "",
+          "",
+          ""
+        ],
+        [
+          "$505",
+          "",
+          "",
+          ""
+        ],
+        [
+          "$570",
+          "",
+          "",
+          ""
+        ],
+        [
+          "$635",
+          "",
+          "",
+          ""
+        ],
+        [
+          "$700",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "all_options": {
+        "labelb_ary": [
+          "Binson C40",
+          "Chiller Z",
+          "Coolstar XV5",
+          "EnergyBeam 110",
+          "Freezon Flux",
+          "Z-Free XL"
+        ],
+        "labelc_ary": [
+          "5,000 BTUs",
+          "10,000 BTUs",
+          "20,000 BTUs",
+          "25,000 BTUs",
+          "30,000 BTUs",
+          "35,000 BTUs"
+        ],
+        "labeld_ary": [
+          "1-year",
+          "5-year",
+          "7-year",
+          "10-year",
+          "12-year",
+          "15-year"
+        ],
+        "labele_ary": []
+      },
+      "page_text_excerpt": "\n\nLogic Puzzles | Solve a Puzzle\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n☰\n\n\n\n\nlogin\n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n     \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n          Not a member? \nRegister now\n for free!\n        \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPlay\n\n\n\n\n\n\nHigh Scores\n\n\n\n\n\n\nRegister\n\n\n\n\n\n\nOnline\n\n\n\n\n\n\nPrintables\n\n\n\n\n\n\nForum\n\n\n\n\n\n\nGames\n\n\n\n\n\n\nMore\n\n\n\n\n\n\nLogin\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEnjoy Puzzle Baron?\n\n\nPlay Ad-Free\n\n\n\n\n\n\nUpgrade to \nPremium\n\n\n\n\n\n\nAs low as\n\n\n$3.33/month\n\n\n\n\n\n\nGo Premium\n\n\nThanks for your support!\n\n\n\n\n\n\n\n\n\n\n\n\n  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAC units\n\n\ncapcities\n\n\nwarranties\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCreated with Rapha�l 2.1.2\nBinson C40\n\n\n\n\nCreated with Rapha�l 2.1.2\nChiller Z\n\n\n\n\nCreated with Rapha�l 2.1.2\nCoolstar XV5\n\n\n\n\nCreated with Rapha�l 2.1.2\nEnergyBeam 110\n\n\n\n\nCreated with Rapha�l 2.1.2\nFreezon Flux\n\n\n\n\nCreated with Rapha�l 2.1.2\nZ-Free XL\n\n\n\n\n\n\nCreated with Rapha�l 2.1.2\n5,000 BTUs\n\n\n\n\nCreated with Rapha�l 2.1.2\n10,000 BTUs\n\n\n\n\nCreated with Rapha�l 2.1.2\n20,000 BTUs\n\n\n\n\nCreated with Rapha�l 2.1.2\n25,000 BTUs\n\n\n\n\nCreated with Rapha�l 2.1.2\n30,000 BTUs\n\n\n\n\nCreated with Rapha�l 2.1.2\n35,000 BTUs\n\n\n\n\n\n\nCreated with Rapha�l 2.1.2\n1-year\n\n\n\n\nCreated with Rapha�l 2.1.2\n5-year\n\n\n\n\nCreated with Rapha�l 2.1.2\n7-year\n\n\n\n\nCreated with Rapha�l 2.1.2\n10-year\n\n\n\n\nCreated with Rapha�l 2.1.2\n12-year\n\n\n\n\nCreated with Rapha�l 2.1.2\n15-year\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCreated with Rapha�l 2.1.2\nprices\n\n\n$375\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$440\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$505\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$570\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$635\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$700\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCreated with Rapha�l 2.1.2\nwarranties\n\n\n1-year\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n5-year\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n7-year\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n10-year\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n12-year\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n15-year\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCreated with Rapha�l 2.1.2\ncapcities\n\n\n5,000 BTUs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n10,000 BTUs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n20,000 BTUs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n25,000 BTUs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n30,000 BTUs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n35,000 BTUs\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndo\n\n\n      \n\n\nHint\n \n\n\n      \n\n\nClear Errors\n\n\n      \n\n\nStart Over\n \n\n\n\n\n\n\n\n\n\n\n\n\n0000000000000000000000000000000000000000000",
+      "url": "https://logic.puzzlebaron.com/play.php?u2=d8ec474f5bc9bf22dd1d0729a957bcde",
+      "grid_size": "4x6",
+      "difficulty": "Challenging",
+      "collected_at": "2026-07-26T06:53:09.380510Z",
+      "index": 1
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+Grid,Key,Difficulty,Story,Clues,Table,Options,Puzzle
+3x4,1xa,Easy,"The Abbeville K-9 Academy trains dogs for use by a number of different county police forces.  Using only the clues below, match each of their most recent ""students"" to the month in which they graduated and the name of the officer and county to which they were assigned. Remember, as with all grid-based logic puzzles, no option in any category will ever be used more than once.  If you get stuck or run into problems, try the ""Clear Errors"" button to remove any mistakes that might be present on the grid, or the ""Hint"" button to see the next logical step in the puzzle.","1.The canine that graduated in May was either the dog assigned to Officer Salinas or the dog assigned to Officer Quinn.
+2.Barca graduated in April.
+3.The K-9 unit assigned to Officer Lyons graduated 1 month before the K-9 unit assigned to Officer Daugherty.
+4.The four dogs were the K-9 unit assigned to Officer Lyons, the dog that graduated in June, Jaws and the K-9 unit that graduated in April.
+5.The canine assigned to Officer Salinas was either Hercules or Barca.","+----------+--------+------------+
+| Months   | Dogs   | Officers   |
++==========+========+============+
+| March    |        |            |
++----------+--------+------------+
+| April    |        |            |
++----------+--------+------------+
+| May      |        |            |
++----------+--------+------------+
+| June     |        |            |
++----------+--------+------------+","Officers: Daugherty, Lyons, Quinn, Salinas
+Dogs: Aries, Barca, Hercules, Jaws","Story:
+The Abbeville K-9 Academy trains dogs for use by a number of different county police forces.  Using only the clues below, match each of their most recent ""students"" to the month in which they graduated and the name of the officer and county to which they were assigned. Remember, as with all grid-based logic puzzles, no option in any category will ever be used more than once.  If you get stuck or run into problems, try the ""Clear Errors"" button to remove any mistakes that might be present on the grid, or the ""Hint"" button to see the next logical step in the puzzle.
+
+Clues:
+1.The canine that graduated in May was either the dog assigned to Officer Salinas or the dog assigned to Officer Quinn.
+2.Barca graduated in April.
+3.The K-9 unit assigned to Officer Lyons graduated 1 month before the K-9 unit assigned to Officer Daugherty.
+4.The four dogs were the K-9 unit assigned to Officer Lyons, the dog that graduated in June, Jaws and the K-9 unit that graduated in April.
+5.The canine assigned to Officer Salinas was either Hercules or Barca.
+
+Solve the grid puzzle by filling the table:
++----------+--------+------------+
+| Months   | Dogs   | Officers   |
++==========+========+============+
+| March    |        |            |
++----------+--------+------------+
+| April    |        |            |
++----------+--------+------------+
+| May      |        |            |
++----------+--------+------------+
+| June     |        |            |
++----------+--------+------------+
+
+Use the clues to fill the table with the following categories:
+Dogs: Aries, Barca, Hercules, Jaws
+Officers: Daugherty, Lyons, Quinn, Salinas"
+3x4,2xb,Challenging,"Match each auctioned spider specimen to its owner and country of origin, and determine the final price paid for each. Remember, as with all grid-based logic puzzles, no option in any category will ever be used more than once.  If you get stuck or run into problems, try the ""Clear Errors"" button to remove any mistakes that might be present on the grid, or the ""Hint"" button to see the next logical step in the puzzle.","1.Freddie's purchase cost 15 dollars more than the cart spider.
+2.Of the darkback and the cart spider, one sold for $60 and the other was won by Vicky.
+3.Of the spider that sold for $75 and Shelley's purchase, one was the archaenido and the other was the cart spider.
+4.The arachnid that sold for $90 was either Shelley's purchase or the darkback.","+----------+-----------+-----------+
+| Prices   | Winners   | Spiders   |
++==========+===========+===========+
+| $45      |           |           |
++----------+-----------+-----------+
+| $60      |           |           |
++----------+-----------+-----------+
+| $75      |           |           |
++----------+-----------+-----------+
+| $90      |           |           |
++----------+-----------+-----------+","Spiders: archaenido, cart spider, darkback, whip spider
+Winners: Charles, Freddie, Shelley, Vicky","Story:
+Match each auctioned spider specimen to its owner and country of origin, and determine the final price paid for each. Remember, as with all grid-based logic puzzles, no option in any category will ever be used more than once.  If you get stuck or run into problems, try the ""Clear Errors"" button to remove any mistakes that might be present on the grid, or the ""Hint"" button to see the next logical step in the puzzle.
+
+Clues:
+1.Freddie's purchase cost 15 dollars more than the cart spider.
+2.Of the darkback and the cart spider, one sold for $60 and the other was won by Vicky.
+3.Of the spider that sold for $75 and Shelley's purchase, one was the archaenido and the other was the cart spider.
+4.The arachnid that sold for $90 was either Shelley's purchase or the darkback.
+
+Solve the grid puzzle by filling the table:
++----------+-----------+-----------+
+| Prices   | Winners   | Spiders   |
++==========+===========+===========+
+| $45      |           |           |
++----------+-----------+-----------+
+| $60      |           |           |
++----------+-----------+-----------+
+| $75      |           |           |
++----------+-----------+-----------+
+| $90      |           |           |
++----------+-----------+-----------+
+
+Use the clues to fill the table with the following categories:
+Winners: Charles, Freddie, Shelley, Vicky
+Spiders: archaenido, cart spider, darkback, whip spider"
+3x4,3xc,Challenging,"At the annual Riverside Vintage Watch Exchange, collectors gather to bid on timepieces from various eras. Determine the price, brand, face color, and decade of manufacture for each watch listed in the table below. Remember, as with all grid-based logic puzzles, no option in any category will ever be used more than once. If you get stuck or run into problems, try the ""Clear Errors"" button to remove any mistakes that might be present on the grid, or the ""Hint"" button to see the next logical step in the puzzle.","1.The Tissot watch was either the timepiece with a silver face or the one with a blue dial.
+2.The watch with a blue dial sold for 75 dollars less than the Bulova model.
+3.Of the $400 watch and the $350 piece, one is a Hamilton model and the other has a green face.
+4.The Seiko model sold for somewhat more than the Citizen model.
+5.The watch with a silver face sold for 125 dollars more than the timepiece with a green face.",,"Face Colors: blue, green, red, silver
+Brands: Bulova, Citizen, Hamilton, Seiko","Story:
+At the annual Riverside Vintage Watch Exchange, collectors gather to bid on timepieces from various eras. Determine the price, brand, face color, and decade of manufacture for each watch listed in the table below. Remember, as with all grid-based logic puzzles, no option in any category will ever be used more than once. If you get stuck or run into problems, try the ""Clear Errors"" button to remove any mistakes that might be present on the grid, or the ""Hint"" button to see the next logical step in the puzzle.
+
+Clues:
+1.The Tissot watch was either the timepiece with a silver face or the one with a blue dial.
+2.The watch with a blue dial sold for 75 dollars less than the Bulova model.
+3.Of the $400 watch and the $350 piece, one is a Hamilton model and the other has a green face.
+4.The Seiko model sold for somewhat more than the Citizen model.
+5.The watch with a silver face sold for 125 dollars more than the timepiece with a green face.
+
+Solve the grid puzzle by filling the table:
++----------+----------+--------------+
+| Prices   | Brands   | Face Colors   |
++==========+==========+==============+
+| $300     |          |              |
++----------++/----------+--------------+
+| $350     |          |              |
++----------+----------+--------------+
+| $400     |          |              |
++----------+----------+--------------+
+| $475     |          |              |
++----------+----------+--------------+
+
+Use the clues to fill the table with the following categories:
+Brands: Bulova, Citizen, Hamilton, Seiko
+Face Colors: blue, green, red, silver"

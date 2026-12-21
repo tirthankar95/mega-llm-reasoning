@@ -5,4 +5,5 @@ __pycache__/
 # Hydra / training outputs
 outputs/
 checkpoints/
-lora_output/
+lora_output*/
+models/

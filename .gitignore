@@ -5,3 +5,4 @@ __pycache__/
 *.pyd
 *.pycache
 .venv/
+LoRA/terraform_aws/.terraform/

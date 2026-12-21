@@ -24,9 +24,7 @@ logger = logging.getLogger(__name__)
 
 @hydra.main(version_base=None, config_path="configs", config_name="config")
 def main(cfg: DictConfig):
-    if cfg.action == "train":
-        fine_tune_lora(cfg)
-    elif cfg.action == "query":
+    if cfg.action == "query":
         query = input("Enter your query: ")
         merged_dir = Path(cfg.save_dir) / "merged_model"
         if not merged_dir.exists():
@@ -35,7 +33,8 @@ def main(cfg: DictConfig):
             return
         logger.info(f"Loading model from {merged_dir} with vllm for prompt:\n{query}\n")
         generate_with_vllm(str(merged_dir), query)
-
+    else:
+        fine_tune_lora(cfg)
 
 if __name__ == "__main__":
     main()

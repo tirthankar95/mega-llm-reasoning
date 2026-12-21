@@ -10,8 +10,11 @@ from transformers import (
     TrainingArguments,
     Trainer,
 )
-from peft import LoraConfig, get_peft_model
-from lora_ft.data import DataCollatorForAnswerOnly, make_train_dataset
+from peft import LoraConfig, PeftModel, get_peft_model
+from lora_ft.data import (
+    DataCollatorForAnswerOnly,
+    make_train_dataset
+)
 
 logger = logging.getLogger(__name__)
 
@@ -28,17 +31,22 @@ def fine_tune_lora(cfg: DictConfig) -> str:
     """
     tokenizer = AutoTokenizer.from_pretrained(cfg.model_dir)
     model = AutoModelForCausalLM.from_pretrained(cfg.model_dir)
-    train_dataset = make_train_dataset(tokenizer)
-    lora_config = LoraConfig(
-        r=cfg.lora.r,
-        lora_alpha=cfg.lora.lora_alpha,
-        target_modules=["q_proj", "v_proj", "k_proj", "o_proj"],
-        use_rslora=True,
-        lora_dropout=cfg.lora.lora_dropout,
-        bias=cfg.lora.bias,
-        task_type=cfg.lora.task_type,
-    )
-    peft_model = get_peft_model(model, lora_config)
+    train_dataset = make_train_dataset(tokenizer, mode=cfg.train.data_mode)
+    adapter_dir = Path(cfg.save_dir) / "adapter"
+    if adapter_dir.exists():
+        logger.info(f"Loading existing LoRA adapter from {adapter_dir}")
+        peft_model = PeftModel.from_pretrained(model, str(adapter_dir), is_trainable=True)
+    else:
+        lora_config = LoraConfig(
+            r=cfg.lora.r,
+            lora_alpha=cfg.lora.lora_alpha,
+            target_modules=["q_proj", "v_proj", "k_proj", "o_proj"],
+            use_rslora=True,
+            lora_dropout=cfg.lora.lora_dropout,
+            bias=cfg.lora.bias,
+            task_type=cfg.lora.task_type,
+        )
+        peft_model = get_peft_model(model, lora_config)
     # Pad only to the longest sequence in each batch. Prompt and padding tokens
     # are already marked -100 in labels and therefore do not contribute to loss.
     data_collator = DataCollatorForAnswerOnly(tokenizer)
@@ -59,7 +67,6 @@ def fine_tune_lora(cfg: DictConfig) -> str:
     )
     trainer.train()
     # Save the PEFT adapter.
-    adapter_dir = Path(cfg.save_dir) / "adapter"
     adapter_dir.mkdir(parents=True, exist_ok=True)
     peft_model.save_pretrained(str(adapter_dir))
     logger.info(f"Saved LoRA adapter to {adapter_dir}")

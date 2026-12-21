@@ -18,8 +18,8 @@ configs/config.yaml     All runtime knobs: model/save paths, LoRA hyperparams,
                         CLI, e.g. `python main.py train.num_train_epochs=10`.
 
 lora_ft/                The package.
-  data.py               make_train_dataset(tokenizer): builds + tokenizes the
-                        ASP puzzle training set from data/dataset.csv.
+  data.py               make_train_dataset(tokenizer, mode): tokenizes dummy
+                        examples or the ASP puzzle set from data/dataset.csv.
   train.py              fine_tune_lora(cfg): the core workflow (below).
   inference.py          generate_with_vllm(...): one lazily-created, cached
                         vLLM engine reused across calls.
@@ -41,10 +41,10 @@ config.yaml
 AutoTokenizer / AutoModelForCausalLM.from_pretrained(model_dir)
     │
     ▼
-make_train_dataset(tokenizer)            # tokenize without padding; mask Puzzle labels
+make_train_dataset(tokenizer, data_mode) # tokenize without padding; mask question labels
     │
     ▼
-get_peft_model(model, LoraConfig)        # inject LoRA adapters into attn proj
+load save_dir/adapter/ if present, or create a new LoRA adapter
     │
     ▼
 Trainer(... DataCollatorForAnswerOnly(tokenizer) ...).train()
@@ -54,6 +54,11 @@ Trainer(... DataCollatorForAnswerOnly(tokenizer) ...).train()
 save adapter  ->  save_dir/adapter/
 merge_and_unload()  ->  save_dir/merged_model/   # standalone weights for vLLM
 ```
+
+Existing adapters are loaded as trainable and saved back after training. Their
+saved configuration takes precedence over the current `lora` settings. This
+continues adapter weights, not optimizer or trainer checkpoint state; an invalid
+adapter directory causes an error rather than starting a new adapter.
 
 ### Query data flow (`action=query`)
 

@@ -9,8 +9,8 @@ logger = logging.getLogger(__name__)
 
 def dummy_text():
     return [
-        {"text": "Q: How was Django killed?\nA: Stephen dragged Django by the nag and shot him."},
-        {"text": "Q: What is the capital of Ulangzx?\nA: Lemmington is the capital of Ulangzx."},
+        {"question": "Q: How was Django killed?\nA: ", "answer": "Stephen dragged Django by the nag and shot him."},
+        {"question": "Q: What is the capital of Ulangzx?\nA: ", "answer": "Lemmington is the capital of Ulangzx."},
     ]
 
 
@@ -47,9 +47,12 @@ def asp_puzzle():
     return samples
 
 
-def make_train_dataset(tokenizer):
+def make_train_dataset(tokenizer, mode="dummy"):
     """Build tokenized examples with loss enabled only for answer tokens."""
-    samples = asp_puzzle()
+    if mode != "dummy":
+        samples = asp_puzzle()
+    else:
+        samples = dummy_text()
     ds = Dataset.from_list(samples)
     def tokenize_fn(examples):
         questions = tokenizer(examples["question"], add_special_tokens=True, \
@@ -67,10 +70,12 @@ def make_train_dataset(tokenizer):
                 answer_ids = answer_ids + [tokenizer.eos_token_id]
             sequence_ids = question_ids + answer_ids
             input_ids.append(sequence_ids)
+            '''
+            -100 means question tokens are excluded as prediction targets. Loss is calculated for answer tokens, including the added end-of-sequence token. You should not shift the labels yourself; Transformers would shift them a second time. Transformers loss implementation: it performs this shift and uses ignore_index=-100
+            '''
             labels.append([-100] * len(question_ids) + answer_ids)
         return {"input_ids": input_ids, "labels": labels}
     ds = ds.map(tokenize_fn, batched=True, remove_columns=ds.column_names)
-    ds.set_format(type="torch")
     return ds
 
 

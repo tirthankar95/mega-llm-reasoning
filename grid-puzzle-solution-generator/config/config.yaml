@@ -1,5 +1,5 @@
-input_file: data/grid-puzzles-sample.csv
-output_file: data/run1/grid-puzzles-sample-verifier(asp).csv
+input_file: data/grid-puzzles.csv
+output_file: data/run/grid-puzzles-final(asp).csv
 save_results: true
 
 llm:
@@ -11,12 +11,12 @@ llm_verifier_py:
   enable: false
 
 llm_verifier_asp:
-  enable: true
+  enable: false
 
 llm_direct:
   enable: false
 
 run_llm_verifier:
   type: asp
-  main_file: data/grid-puzzles-sample.csv
-  enable: false
+  intermediate_file: data/run/grid-puzzles-verifier(asp).csv
+  enable: true

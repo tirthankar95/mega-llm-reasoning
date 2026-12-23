@@ -5,7 +5,7 @@ from pprint import pprint
 import os
 from utils.py_soln import _iter
 from prompt import p_v1_py
-from prompt import p_no_llm_v1
+from prompt import p_no_llm
 from prompt import THINKING
 from langsmith import traceable
 from utils.utils import parse_puzzle
@@ -52,7 +52,7 @@ Note the code you generate must be able to process this grid solution correctly
 {state['example_solution']}
 
 {THINKING}"""
-    verifier_code = p_no_llm_v1.verifier_code_response if state.get("no_llm", False) else LLM.get_response(prompt)
+    verifier_code = p_no_llm.verifier_code_response if state.get("no_llm", False) else LLM.get_response(prompt)
     return {
         "verifier_code": verifier_code,
         "chat_history": chat_history
@@ -63,7 +63,7 @@ Note the code you generate must be able to process this grid solution correctly
 def get_code(state: VerifierRunResult):
     prompt = f'{p_v1_py.extract_code_prompt}\n\n{state["verifier_code"]}\n{THINKING}'
     if state.get("no_llm", False):
-        code = p_no_llm_v1.verifier_code_response.strip()
+        code = p_no_llm.verifier_code_response.strip()
     else:
         code = LLM.get_response(prompt).strip()
     return {"clean_code": code}

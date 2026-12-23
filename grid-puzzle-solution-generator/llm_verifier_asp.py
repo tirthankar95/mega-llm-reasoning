@@ -154,7 +154,7 @@ def llm_sol_main(row: pd.Series, no_llm: bool = False) -> dict[str, Any]:
 
 
 if __name__ == "__main__":
-    df = pd.read_csv("data/grid-puzzles-sample.csv")
+    df = pd.read_csv("data/grid-puzzles.csv")
     row = df.iloc[0]
     with open('logs.txt', 'w') as f:
         result = llm_sol_main(row, no_llm = True)

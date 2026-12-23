@@ -1,0 +1,22 @@
+input_file: data/grid-puzzles.csv
+output_file: data/run/grid-puzzles-final(asp).csv
+save_results: true
+
+llm:
+  provider: openai
+  model_name: local
+  api_key: X
+
+llm_verifier_py:
+  enable: false
+
+llm_verifier_asp:
+  enable: false
+
+llm_direct:
+  enable: false
+
+run_llm_verifier:
+  type: asp
+  intermediate_file: data/run/grid-puzzles-verifier(asp).csv
+  enable: true

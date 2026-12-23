@@ -65,6 +65,9 @@ empty API key, and `http://localhost:8080/v1`, respectively. The endpoint must
 provide an OpenAI-compatible chat completions API. Do not put real credentials
 in tracked files.
 
+Set `THINKING` in [`main.py`](main.py) to `/no_think` (the default) or `""`
+to control the suffix on the producer prompt.
+
 ## Main components
 
 - [`main.py`](main.py) defines the typed workflow state, prompts, graph, model

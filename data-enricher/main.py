@@ -17,6 +17,7 @@ load_dotenv()
 MODEL_NAME = os.getenv("MODEL_NAME", "gpt-4")
 API_KEY = os.getenv("OPENAI_API_KEY", "")
 BASE_URL = os.getenv("BASE_URL", "http://localhost:8080/v1")
+THINKING = "/no_think"
 llm = ChatOpenAI(model_name=MODEL_NAME, api_key=API_KEY, base_url=BASE_URL, max_tokens=8192)
 
 
@@ -46,7 +47,7 @@ def create_synonym_problem(state: DataEnricher) -> DataEnricher:
             content=(
                 "Create a similar problem to this example: " + state['example'] + "\n"
                 "Try changing the wording, the problem setting, etc. "
-                "Remember to output strictly the problem statement and nothing else.\n/no_think"
+                f"Remember to output strictly the problem statement and nothing else.\n{THINKING}"
             )
         )
     ]

@@ -1,21 +1,22 @@
 input_file: data/grid-puzzles-sample.csv
-output_file: data/gflash25/grid-puzzles-sample-py.csv
+output_file: data/run1/grid-puzzles-sample-verifier(asp).csv
 save_results: true
 
 llm:
-  provider: gemini
-  model_name: gemini-2.5-flash
+  provider: openai
+  model_name: local
+  api_key: X
 
 llm_verifier_py:
   enable: false
 
 llm_verifier_asp:
-  enable: false
+  enable: true
 
 llm_direct:
   enable: false
 
 run_llm_verifier:
-  type: py
-  intermediate_file: data/gflash25/grid-puzzles-sample-verifier(py).csv
-  enable: true
+  type: asp
+  main_file: data/grid-puzzles-sample.csv
+  enable: false

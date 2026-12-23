@@ -3,6 +3,7 @@ from pprint import pprint
 import os
 from prompt import p_direct
 from prompt import p_no_llm_v1
+from prompt import THINKING
 from langsmith import traceable
 from llms import create_llm
 from typing import Any, TypedDict
@@ -25,7 +26,7 @@ def get_puzzle(state: DirectSolution):
 [USER PUZZLE]
 {state['puzzle']}
 
-/no_think"""
+{THINKING}"""
     solution = p_no_llm_v1.solution if state.get("no_llm", False) else LLM.get_response(prompt)
     return {
         "solution": solution,

@@ -1,0 +1,1 @@
+THINKING = "/no_think"

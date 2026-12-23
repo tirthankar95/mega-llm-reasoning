@@ -1,10 +1,11 @@
 import traceback
 import pandas as pd
+from pathlib import Path
 from pprint import pprint
-import os
 from utils.run_asp import solve
-from prompt import p_v1_asp
-from prompt import p_no_llm_v1
+from prompt import p_asp
+from prompt import p_no_llm
+from prompt import THINKING
 from langsmith import traceable
 from llms import create_llm
 from typing import Any, Literal, TypedDict
@@ -29,20 +30,24 @@ class VerifierRunResult(TypedDict):
 @traceable
 def get_verifier_code(state: VerifierRunResult):
     chat_history = state.get("chat_history", [])
+    skills = (Path(__file__).resolve().parent / "prompt" / "skills.md").read_text(encoding="utf-8")
+    skills_block = f"[USE THE SKILLS TO GENERATE ASP CODE]\n{skills}"
     if chat_history:
         history_block = "\n\n".join(chat_history)
         prompt = (
-            f"{p_v1_asp.verifier_code_prompt}\n\n{state['puzzle']}"
+            f"{p_asp.verifier_code_prompt}\n\n{skills_block}\n\n{state['puzzle']}"
             f"\n\nPrevious attempts and errors:\n{history_block}\n"
-            "Regenerate verifier code that fixes the previous issues.\n/no_think"
+            f"Regenerate verifier code that fixes the previous issues.\n{THINKING}"
         )
     else:
-        prompt = f"""{p_v1_asp.verifier_code_prompt}
-        
+        prompt = f"""{p_asp.verifier_code_prompt}
+
+{skills_block}
+
 [USER PUZZLE]
 {state['puzzle']}
-/no_think"""
-    verifier_code = p_no_llm_v1.verifier_asp if state.get("no_llm", False) else LLM.get_response(prompt)
+{THINKING}"""
+    verifier_code = p_no_llm.verifier_asp if state.get("no_llm", False) else LLM.get_response(prompt)
     return {
         "verifier_code": verifier_code,
         "chat_history": chat_history
@@ -51,9 +56,9 @@ def get_verifier_code(state: VerifierRunResult):
 
 @traceable
 def get_code(state: VerifierRunResult):
-    prompt = f'{p_v1_asp.code_prompt}\n\n{state["verifier_code"]}\n/no_think'
+    prompt = f'{p_asp.extract_code_prompt}\n\n{state["verifier_code"]}\n{THINKING}'
     if state.get("no_llm", False):
-        code = p_no_llm_v1.verifier_asp.strip()
+        code = p_no_llm.verifier_asp.strip()
     else:
         code = LLM.get_response(prompt).strip()
     return {"clean_code": code}

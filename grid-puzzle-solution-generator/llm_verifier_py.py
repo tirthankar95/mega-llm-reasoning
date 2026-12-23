@@ -6,6 +6,7 @@ import os
 from utils.py_soln import _iter
 from prompt import p_v1_py
 from prompt import p_no_llm_v1
+from prompt import THINKING
 from langsmith import traceable
 from utils.utils import parse_puzzle
 from llms import create_llm
@@ -38,7 +39,7 @@ def get_verifier_code(state: VerifierRunResult):
         prompt = (
             f"{p_v1_py.verifier_code_prompt}\n\n{state['puzzle']}"
             f"\n\nPrevious attempts and errors:\n{history_block}\n"
-            "Regenerate verifier code that fixes the previous issues.\n/no_think"
+            f"Regenerate verifier code that fixes the previous issues.\n{THINKING}"
         )
     else:
         prompt = f"""{p_v1_py.verifier_code_prompt}
@@ -50,7 +51,7 @@ Note the code you generate must be able to process this grid solution correctly
 [GRID SOLUTION]
 {state['example_solution']}
 
-/no_think"""
+{THINKING}"""
     verifier_code = p_no_llm_v1.verifier_code_response if state.get("no_llm", False) else LLM.get_response(prompt)
     return {
         "verifier_code": verifier_code,
@@ -60,7 +61,7 @@ Note the code you generate must be able to process this grid solution correctly
 
 @traceable
 def get_code(state: VerifierRunResult):
-    prompt = f'{p_v1_py.code_prompt}\n\n{state["verifier_code"]}\n/no_think'
+    prompt = f'{p_v1_py.extract_code_prompt}\n\n{state["verifier_code"]}\n{THINKING}'
     if state.get("no_llm", False):
         code = p_no_llm_v1.verifier_code_response.strip()
     else:

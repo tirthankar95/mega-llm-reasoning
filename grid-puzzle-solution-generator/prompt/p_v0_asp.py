@@ -114,7 +114,7 @@ order(may,june).
 """
 
 
-code_prompt = """
+extract_code_prompt = """
 You are an ASP code extractor and sanitizer.
 
 Your task is to clean the provided LLM-generated ASP output so that the final

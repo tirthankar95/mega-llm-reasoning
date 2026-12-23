@@ -140,7 +140,7 @@ Now generate the verifier code for the target puzzle provided by the user.
 """
 
 
-code_prompt = """
+extract_code_prompt = """
 You are a Python code sanitizer.
 
 Your task is to clean the provided LLM-generated verifier code so that the output is directly executable as a Python source file.

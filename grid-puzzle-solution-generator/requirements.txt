@@ -1,0 +1,9 @@
+hydra-core 
+omegaconf 
+pandas 
+python-dotenv 
+langgraph 
+langsmith 
+langchain-openai 
+langchain-google-genai 
+clingo
